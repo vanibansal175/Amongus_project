@@ -1,0 +1,6 @@
+images/
+.DS_Store
+*.log
+*.tmp
+*.bak
+*.swp
